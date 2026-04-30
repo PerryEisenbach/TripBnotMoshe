@@ -1,0 +1,17 @@
+﻿<Window x:Class="TripBnotMoshe.GoToListWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:TripBnotMoshe"
+        mc:Ignorable="d"
+        Title="GoToListWindow" Height="450" Width="800">
+    <StackPanel HorizontalAlignment="Center" Margin="20">
+        <Label Content="כניסה למורה"/>
+        <Label Content="ת''ז"/>
+        <TextBox x:Name="tbTeacherId"/>
+
+        <Button Name="btGoToList" Content="רשימת משתמשי המערכת" Click="OpenUsers"/>
+        <Button Name="btGoToStudentsList" Content="רשימת תלמידות הכיתה" Click="OpenStudents"/>
+        </StackPanel>
+</Window>

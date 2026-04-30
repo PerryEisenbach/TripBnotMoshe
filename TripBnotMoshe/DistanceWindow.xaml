@@ -1,0 +1,22 @@
+﻿<Window x:Class="TripBnotMoshe.DistanceWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="DistanceWindow"
+        Height="400"
+        Width="350"
+        Loaded="Window_Loaded">
+
+    <StackPanel Margin="10">
+
+        <TextBlock Text="בדיקת מרחק תלמידות" FontSize="18" />
+
+        <TextBlock Text="תעודת זהות מורה"/>
+
+        <TextBox x:Name="tbTeacherId"/>
+
+        <Button Content="בדוק מרחקים" Click="CheckDistance" />
+
+        <ListBox x:Name="lbResults" Height="220"/>
+
+    </StackPanel>
+</Window>

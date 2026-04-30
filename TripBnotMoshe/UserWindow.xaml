@@ -1,0 +1,26 @@
+﻿<Window x:Class="TripBnotMoshe.UserWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:TripBnotMoshe"
+        mc:Ignorable="d"
+        Title="UserWindow" Height="450" Width="800">
+    <StackPanel HorizontalAlignment="Center" Margin="20">
+        <Label Content="ת''ז"/>
+        <TextBox x:Name="tbUserID"/>
+        <Label Content="שם פרטי"/>
+        <TextBox x:Name="tbFirstName"/>
+        <Label Content="שם משפחה"/>
+        <TextBox x:Name="tbLastName"/>
+        <Label Content="מספר כיתה"/>
+        <TextBox x:Name="tbClassNumber"/>
+        <Label Content="בחירת משתמש"/>
+        <ComboBox x:Name="cbUserType">
+            <ComboBoxItem Content="Student" Tag="Student" IsSelected="True"/>
+            <ComboBoxItem Content="Teacher" Tag="Teacher"/>
+        </ComboBox>
+        <Label Content="הוספת משתמש"/>
+        <Button Name="btUpdate" Content="הוספת משתמש" Click="SaveUser"/>
+    </StackPanel>
+        </Window>

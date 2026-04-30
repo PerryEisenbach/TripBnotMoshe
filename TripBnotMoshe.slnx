@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="Readme.md" />
+  </Folder>
+  <Project Path="DTO/DTO.csproj" Id="9f9f6877-2f77-4c4e-befb-899fc3c7032f" />
+  <Project Path="TripBnotMoshe/TripBnotMoshe.csproj" />
+  <Project Path="TripWebAPI/TripWebAPI.csproj" Id="806e4930-4254-4a11-8729-aab3aaf56996" />
+</Solution>
